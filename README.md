@@ -1,23 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3a0000&height=220&section=header&text=NACHTZZ&fontSize=65&fontColor=FF2E2E&animation=fadeIn&fontAlignY=35&desc=%E8%A6%9A%E9%86%92%20%2F%2F%20%E6%BC%86%E9%BB%92&descAlignY=58&descSize=20&descColor=FF2E2E" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3a0000&height=190&section=header" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF2E2E&background=000000&center=true&vCenter=true&width=620&lines=%24%20whoami;nachtzz%20%E2%80%94%2018%20anos%20%2F%2F%20BR;%E7%B4%85%E8%93%AE;%24%20cat%20status.txt;c%C3%B3digo%20.%20caos%20.%20controle;%E8%A6%9A%E9%86%92;%E5%8F%8D%E9%80%86%20%2F%2F%20%E6%BC%86%E9%BB%92" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=55&duration=4000&pause=100000&color=FF2E2E&background=000000&center=true&vCenter=true&width=620&height=90&repeat=false&lines=Nachtzz" alt="Nachtzz" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=500&size=20&duration=4000&pause=100000&color=FF2E2E&background=000000&center=true&vCenter=true&width=620&height=40&repeat=false&lines=%E8%A6%9A%E9%86%92%20%2F%2F%20%E6%BC%86%E9%BB%92" alt="subtitle" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF2E2E&background=000000&center=true&vCenter=true&width=620&lines=%24%20whoami;nachtzz%20%E2%80%94%2018%20%2F%2F%20BR;%E7%B4%85%E8%93%AE;%24%20cat%20status.txt;c%C3%B3digo%20.%20caos%20.%20controle;%E8%A6%9A%E9%86%92;%E5%8F%8D%E9%80%86%20%2F%2F%20%E6%BC%86%E9%BB%92" alt="typing" />
 
 </div>
 
 <p align="center"><code>──────── root@nachtzz:~# ────────</code></p>
 
 ```text
-┌─[nachtzz@matrix]─[~]
-└──╼ whoami
+$ ./archlinux-installer.sh
+
+                   -`
+                  .o+`
+                 `ooo/
+                `+oooo:
+               `+oooooo:
+               -+oooooo+:
+             `/:-:++oooo+:
+            `/++++/+++++++:
+           `/++++++++++++++:
+          `/+++ooooooooooooo/`
+         ./ooosssso++osssssso+`
+        .oossssso-````/ossssss+`
+       -osssssso.      :ssssssso.
+      :osssssss/        osssso+++.
+     /ossssssss/        +ssssooo/-
+   `/ossssso+/:-        -:/+osssso+-
+  `+sso+:-`                 `.-/+oso:
+ `++:.                           `-/+/
+ .`                                 `/
+
+[INFO] detectando disco de destino...
+[OK]   /dev/nvme0n1 — 1024GB
+[OK]   particionando disco
+[OK]   instalando base: linux, linux-firmware, nachtzz-core
+[WARN] nível de cafeína: crítico
+[OK]   configurando usuário: nachtzz
+[OK]   hostname definido como nachtzz-os
+[DONE] sistema pronto — bem-vindo, nachtzz.
+
+$ whoami
     nachtzz · 18 · BR
 
-└──╼ cat 自己紹介.txt
+$ cat 自己紹介.txt
     > código, cybersegurança, caos controlado
     > construindo o truppe — voz e texto sem concessão
 
-└──╼ status
+$ status
     覚醒 — 進行中
 ```
 
@@ -26,7 +60,7 @@
 ### 🛠️ 技術スタック
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=archlinux,linux,html,css,js,python,git,github,vscode&theme=dark" alt="tech stack" />
 </p>
 
 ### 📊 統計
